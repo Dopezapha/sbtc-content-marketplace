@@ -1,0 +1,70 @@
+;; Error Codes - Centralized error constants
+;; This contract defines all error codes used across the platform
+
+;; General errors (100-199)
+(define-constant ERR-NOT-AUTHORIZED (err u100))
+(define-constant ERR-INVALID-AMOUNT (err u101))
+(define-constant ERR-INSUFFICIENT-BALANCE (err u102))
+(define-constant ERR-TRANSFER-FAILED (err u103))
+(define-constant ERR-INVALID-PRINCIPAL (err u104))
+(define-constant ERR-ALREADY-EXISTS (err u105))
+(define-constant ERR-NOT-FOUND (err u106))
+(define-constant ERR-INVALID-INPUT (err u107))
+
+;; Content errors (200-299)
+(define-constant ERR-CONTENT-NOT-FOUND (err u200))
+(define-constant ERR-CONTENT-ALREADY-EXISTS (err u201))
+(define-constant ERR-CONTENT-NOT-ACTIVE (err u202))
+(define-constant ERR-ACCESS-DENIED (err u203))
+(define-constant ERR-CONTENT-EXPIRED (err u204))
+(define-constant ERR-INVALID-CONTENT-TYPE (err u205))
+
+;; Creator errors (300-399)
+(define-constant ERR-CREATOR-NOT-REGISTERED (err u300))
+(define-constant ERR-CREATOR-ALREADY-REGISTERED (err u301))
+(define-constant ERR-CREATOR-NOT-VERIFIED (err u302))
+(define-constant ERR-INVALID-CREATOR-DATA (err u303))
+
+;; Payment errors (400-499)
+(define-constant ERR-PAYMENT-FAILED (err u400))
+(define-constant ERR-INSUFFICIENT-PAYMENT (err u401))
+(define-constant ERR-PAYMENT-ALREADY-PROCESSED (err u402))
+(define-constant ERR-INVALID-PAYMENT-METHOD (err u403))
+(define-constant ERR-REFUND-FAILED (err u404))
+
+;; Platform errors (500-599)
+(define-constant ERR-PLATFORM-PAUSED (err u500))
+(define-constant ERR-INVALID-FEE (err u501))
+(define-constant ERR-UPGRADE-FAILED (err u502))
+
+;; Getter functions for external contracts
+(define-read-only (get-not-authorized) ERR-NOT-AUTHORIZED)
+(define-read-only (get-invalid-amount) ERR-INVALID-AMOUNT)
+(define-read-only (get-insufficient-balance) ERR-INSUFFICIENT-BALANCE)
+(define-read-only (get-transfer-failed) ERR-TRANSFER-FAILED)
+(define-read-only (get-invalid-principal) ERR-INVALID-PRINCIPAL)
+(define-read-only (get-already-exists) ERR-ALREADY-EXISTS)
+(define-read-only (get-not-found) ERR-NOT-FOUND)
+(define-read-only (get-invalid-input) ERR-INVALID-INPUT)
+
+(define-read-only (get-content-not-found) ERR-CONTENT-NOT-FOUND)
+(define-read-only (get-content-already-exists) ERR-CONTENT-ALREADY-EXISTS)
+(define-read-only (get-content-not-active) ERR-CONTENT-NOT-ACTIVE)
+(define-read-only (get-access-denied) ERR-ACCESS-DENIED)
+(define-read-only (get-content-expired) ERR-CONTENT-EXPIRED)
+(define-read-only (get-invalid-content-type) ERR-INVALID-CONTENT-TYPE)
+
+(define-read-only (get-creator-not-registered) ERR-CREATOR-NOT-REGISTERED)
+(define-read-only (get-creator-already-registered) ERR-CREATOR-ALREADY-REGISTERED)
+(define-read-only (get-creator-not-verified) ERR-CREATOR-NOT-VERIFIED)
+(define-read-only (get-invalid-creator-data) ERR-INVALID-CREATOR-DATA)
+
+(define-read-only (get-payment-failed) ERR-PAYMENT-FAILED)
+(define-read-only (get-insufficient-payment) ERR-INSUFFICIENT-PAYMENT)
+(define-read-only (get-payment-already-processed) ERR-PAYMENT-ALREADY-PROCESSED)
+(define-read-only (get-invalid-payment-method) ERR-INVALID-PAYMENT-METHOD)
+(define-read-only (get-refund-failed) ERR-REFUND-FAILED)
+
+(define-read-only (get-platform-paused) ERR-PLATFORM-PAUSED)
+(define-read-only (get-invalid-fee) ERR-INVALID-FEE)
+(define-read-only (get-upgrade-failed) ERR-UPGRADE-FAILED)
